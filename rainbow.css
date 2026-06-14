@@ -1,0 +1,53 @@
+#synth-container {
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  height: 87vh;
+  width: 100vw;
+  font-family: "Helvetica Neue";
+}
+
+@media screen and (max-width: 768px) {
+  #synth-container {
+    height: 100vh;
+    transform: rotate(90deg) scale(0.6) translateX(-10vh);
+    transform-origin: center center;
+  }
+  .synth-table {
+    max-width: unset !important;
+  }
+}
+
+#synth-container tr {
+  display: flex !important;
+  margin: auto;
+}
+
+#synth-container td {
+  padding: 3px;
+}
+
+.synth-btn {
+  border-radius: 30%;
+  height: 60px;
+  width: 60px;
+  transition: transform 0.15s ease-out;
+  -webkit-tap-highlight-color: transparent;
+  border: 0;
+}
+
+.note {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.synth-info {
+  color: black;
+  margin: auto;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and IE 11 */
+  user-select: none; /* Standard syntax */
+}

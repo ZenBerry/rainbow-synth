@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <script src="https://unpkg.com/@zenberry/quico/dist/quico.js"></script>
+  <quico>R</quico>
+  <head>
+    <title>The rainbow synth.</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  </head>
+
+  <body>
+    <div id="synth-container">
+      <div id="scales" title="Works only if played using touch for now." class="synth-info">Scales are off.</div>
+      <div id="octaves" title="Works only if played using touch for now." class="synth-info">Octaves are on.</div>
+
+      <table class="synth-table" style="margin:auto">
+        
+      </table>
+      <div id="just" title="Just intonation. Works with both Audio out and Midi out, but for Midi out, Luna DAW is needed." class="synth-info">Just is off.</div>
+      <div class="synth-info" title="Enter + key to set.">Just root: <div style="display:inline;" id="justRoot">440</div></div>
+
+      <div id="midiOut" class="synth-info"><b>Audio out</b> | Midi out</div>
+      <!-- <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" style="margin:auto">
+        <input type="hidden" name="cmd" value="_s-xclick" />
+        <input type="hidden" name="hosted_button_id" value="TGMMKXD4KVTNL" />
+        <input type="hidden" name="currency_code" value="USD" />
+        <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_buynowCC_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Buy Now" />
+      </form> -->
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/webmidi@latest/dist/iife/webmidi.iife.js"></script>
+    <script type="module" src="rainbow.js"></script>
+  </body>
+
+</html>
